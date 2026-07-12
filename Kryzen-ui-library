@@ -1,4 +1,4 @@
-local KryzenUI = {}
+local VoidUI = {}
 
 function VoidUI.TweenInstance(_, target, duration, property, value)
     local tweenService = game:GetService("TweenService")
@@ -93,19 +93,19 @@ function VoidUI.NewWindow(_, userConfig)
     end
     
     local defaultConfig = {
-        Title = "Kryzen UI",
+        Title = "Void UI",
         Description = "By Puge & Nexiro",
         Icon = "https://www.roblox.com/Thumbs/Asset.ashx?width=420&height=420&assetId=128948495957267",
         Resizable = true,
         ReopenButton = {
-            ButtonIcon = "rbxassetid://1234567890",
+            ButtonIcon = "rbxassetid://128948495957267",
             ButtonColorStroke = Color3.fromRGB(255, 0, 0),
             ButtonBackgroundColor = Color3.fromRGB(0, 0, 0),
             ButtonPosition = UDim2.new(0.267, -171, 0.437, -115),
             ButtonSize = UDim2.new(0, 50, 0, 50)
         },
         Watermark = {
-            Text = "Kryzen",
+            Text = "VoidUi",
             Position = "bottom-left",
             Size = 14,
             Opacity = 1,
@@ -811,7 +811,7 @@ function VoidUI.NewWindow(_, userConfig)
     local tabManager = {}
     
     function tabManager.AddTab(title, tabConfig)
-        local config = KryzenUI.MakeConfig({
+        local config = VoidUI.MakeConfig({
             Title = "Tab < Missing Title >",
             Border = true,
             Icon = ""
@@ -960,7 +960,7 @@ function VoidUI.NewWindow(_, userConfig)
         local sectionManager = {}
         
         function sectionManager.AddSection(sectionTitle, sectionConfig)
-            local config = KryzenUI.MakeConfig({
+            local config = VoidUI.MakeConfig({
                 Title = "Section < Missing Title >",
                 Opened = false,
                 Collapsible = true,
@@ -1152,7 +1152,7 @@ function VoidUI.NewWindow(_, userConfig)
             local componentManager = {}
             
             function componentManager.AddToggle(toggleTitle, toggleConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Toggle",
                     Description = "",
                     Default = false,
@@ -1365,7 +1365,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddButton(buttonTitle, buttonConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Button < Missing Title >",
                     Description = "",
                     ButtonIcon = "rbxassetid://85905776508942",
@@ -1482,7 +1482,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddDropdown(dropdownTitle, dropdownConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Dropdown",
                     Description = "",
                     Values = {},
@@ -1900,7 +1900,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddInput(inputTitle, inputConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Input",
                     Description = "",
                     Placeholder = "",
@@ -2047,7 +2047,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddSlider(sliderTitle, sliderConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Slider < Missing Title >",
                     Description = "",
                     Max = 100,
@@ -2226,7 +2226,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddSeperator(seperatorTitle, seperatorConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "",
                     Border = true,
                     TextAlignment = "Left",
@@ -2313,7 +2313,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddParagraph(paragraphTitle, paragraphConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Paragraph < Missing Title >",
                     Content = ""
                 }, paragraphConfig or {})
@@ -2495,7 +2495,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddStats(statsTitle, statsConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Stats < Missing Title >",
                     StatsList = {}
                 }, statsConfig or {})
@@ -2620,7 +2620,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddChangelogs(changelogTitle, changelogConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Changelogs",
                     Description = "",
                     PrevVersion = "v0.0",
@@ -2791,7 +2791,7 @@ function VoidUI.NewWindow(_, userConfig)
             end
             
             function componentManager.AddKeybind(keybindTitle, keybindConfig)
-                local config = KryzenUI.MakeConfig({
+                local config = VoidUI.MakeConfig({
                     Title = "Keybind",
                     Desc = "",
                     Default = Enum.KeyCode.RightShift,
@@ -3036,4 +3036,4 @@ function VoidUI.Notify(notificationConfig)
     end)
 end
 
-return KryzenUI
+return VoidUI
